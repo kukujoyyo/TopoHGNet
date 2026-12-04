@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "topohgnet"
+version = "0.1.0"
+description = "TopoHGNet: Bidirectional Diagonal Graph and Prototype Hypergraph Network for Road Extraction"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Yuhao Wang", email = "ywang322@cougarnet.uh.edu"}
+]
+
+[tool.setuptools.packages.find]
+include = ["topohgnet*"]

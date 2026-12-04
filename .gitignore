@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Datasets, checkpoints, and experiment logs
+data/
+outputs/
+experiments/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
